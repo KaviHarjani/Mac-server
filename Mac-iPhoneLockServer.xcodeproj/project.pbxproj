@@ -1,0 +1,495 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		015B7D2A740C68B83271AD71 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DC10E41E67FEE6D657EDF805 /* CoreGraphics.framework */; };
+		082DD269AF81F42763E24D32 /* MainWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FB59FE6DC15457E10C88B18 /* MainWindowController.swift */; };
+		116F67CE70AF18B658E9C093 /* ConnectionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8AD65AD83AD774A0A9208D1 /* ConnectionHandler.swift */; };
+		13372F9C0FDCEF4881877C7E /* WebSocketConnectionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16F3CDE15DB780B1E0ADB318 /* WebSocketConnectionHandler.swift */; };
+		21D0D311C935461E6F3F035F /* ActivityEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E63C2B18A6DA1F305DEC2F4 /* ActivityEvent.swift */; };
+		2751D3962B25A95CB4F2F662 /* CameraService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B1AF609B8AA221AD3D42E11 /* CameraService.swift */; };
+		2C6F38AF15E8CBBAFCEF2A1F /* ActivityMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CDD6C5A5128A813D33626E1 /* ActivityMonitor.swift */; };
+		2CEE24A92EB35E8F0D9CF03E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9EBFF5B09B983FB0BCEF09DA /* Assets.xcassets */; };
+		61295BAE3D9D28D6A24B9FC6 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AB73B94AA56303B3FC377054 /* SwiftUI.framework */; };
+		6A5F36D3E73C1BCBBFEFBA73 /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73A161488C8ECCE4F9F0A9D2 /* Message.swift */; };
+		749D5296BB7C67F442C7CE48 /* ServerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBB9BA04D1B6D00E5F809AFC /* ServerManager.swift */; };
+		76504705BC9139BCBBF0B533 /* ServerConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8666638AFF03E7F1F5A015D3 /* ServerConfig.swift */; };
+		8EAE866FD939F0E9C6BFF68C /* LockService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2DA92FC11142B00F24916B4 /* LockService.swift */; };
+		9B4A455C76E08BBFFFB60BBE /* Mac_iPhoneLockServerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72B58A20829C93640E90A99E /* Mac_iPhoneLockServerApp.swift */; };
+		9F59901F33427E10D1A0DC22 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B26C53EAA3C7A04F2F3465A5 /* AVFoundation.framework */; };
+		A5CF93AD2D096A670F996272 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB5137741D24B4E9D92517E0 /* AppDelegate.swift */; };
+		A77E6D03F5E5873A4A3EC327 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 711ED8A11B87F8734D8CA1FD /* Extensions.swift */; };
+		CD0338744A474F8975B5CC04 /* PreferencesWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16941E2E94DB4921175FE6EC /* PreferencesWindowController.swift */; };
+		CEB5AD489168E1F6C7971C9F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D286A05611843F24114D3527 /* ContentView.swift */; };
+		D22DDF270FE6F4C63DACDB7A /* Mac-iPhoneLockServer.xcodeproj in Resources */ = {isa = PBXBuildFile; fileRef = 16F628B998A8F4B329627B11 /* Mac-iPhoneLockServer.xcodeproj */; };
+		D712DEFBFFD94E85E8AEED34 /* MessageParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F4F3EE1EDC7BDE7A4AF2678 /* MessageParser.swift */; };
+		DC5F13CC3EB256E662B852D7 /* Network.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E6D6D6609E6109D5A0159E28 /* Network.framework */; };
+		DF88465937698F73BE907BA1 /* StatusViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F26F5A480A2379EC38796E01 /* StatusViewController.swift */; };
+		E8C329C5D08DD6D729368C1E /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 26A158E04DC90CB1F02552F6 /* IOKit.framework */; };
+		F5017787B8D3AC11C905C798 /* PreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D02B246C77C03222078988A1 /* PreferencesView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0CDD6C5A5128A813D33626E1 /* ActivityMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityMonitor.swift; sourceTree = "<group>"; };
+		16941E2E94DB4921175FE6EC /* PreferencesWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesWindowController.swift; sourceTree = "<group>"; };
+		16F3CDE15DB780B1E0ADB318 /* WebSocketConnectionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketConnectionHandler.swift; sourceTree = "<group>"; };
+		16F628B998A8F4B329627B11 /* Mac-iPhoneLockServer.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "Mac-iPhoneLockServer.xcodeproj"; sourceTree = "<group>"; };
+		26A158E04DC90CB1F02552F6 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = IOKit.framework; sourceTree = "<group>"; };
+		4DFB1AAA1C1803E704AA4CA7 /* Mac-iPhoneLockServer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Mac-iPhoneLockServer.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E63C2B18A6DA1F305DEC2F4 /* ActivityEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityEvent.swift; sourceTree = "<group>"; };
+		5FB59FE6DC15457E10C88B18 /* MainWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowController.swift; sourceTree = "<group>"; };
+		711ED8A11B87F8734D8CA1FD /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		72B58A20829C93640E90A99E /* Mac_iPhoneLockServerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mac_iPhoneLockServerApp.swift; sourceTree = "<group>"; };
+		73A161488C8ECCE4F9F0A9D2 /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		7B1AF609B8AA221AD3D42E11 /* CameraService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraService.swift; sourceTree = "<group>"; };
+		8666638AFF03E7F1F5A015D3 /* ServerConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerConfig.swift; sourceTree = "<group>"; };
+		9EBFF5B09B983FB0BCEF09DA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9F4F3EE1EDC7BDE7A4AF2678 /* MessageParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageParser.swift; sourceTree = "<group>"; };
+		AB73B94AA56303B3FC377054 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = SwiftUI.framework; sourceTree = "<group>"; };
+		B26C53EAA3C7A04F2F3465A5 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = AVFoundation.framework; sourceTree = "<group>"; };
+		B8AD65AD83AD774A0A9208D1 /* ConnectionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionHandler.swift; sourceTree = "<group>"; };
+		CB5137741D24B4E9D92517E0 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D02B246C77C03222078988A1 /* PreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesView.swift; sourceTree = "<group>"; };
+		D286A05611843F24114D3527 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D2DA92FC11142B00F24916B4 /* LockService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockService.swift; sourceTree = "<group>"; };
+		DC10E41E67FEE6D657EDF805 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = CoreGraphics.framework; sourceTree = "<group>"; };
+		E6D6D6609E6109D5A0159E28 /* Network.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = Network.framework; sourceTree = "<group>"; };
+		F26F5A480A2379EC38796E01 /* StatusViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusViewController.swift; sourceTree = "<group>"; };
+		F31CF098BA36F401AF8D7D44 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FBB9BA04D1B6D00E5F809AFC /* ServerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		047959DC405A763D6C524B79 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC5F13CC3EB256E662B852D7 /* Network.framework in Frameworks */,
+				9F59901F33427E10D1A0DC22 /* AVFoundation.framework in Frameworks */,
+				015B7D2A740C68B83271AD71 /* CoreGraphics.framework in Frameworks */,
+				E8C329C5D08DD6D729368C1E /* IOKit.framework in Frameworks */,
+				61295BAE3D9D28D6A24B9FC6 /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0377ED1224ECFF42DF717C15 /* Server */ = {
+			isa = PBXGroup;
+			children = (
+				B8AD65AD83AD774A0A9208D1 /* ConnectionHandler.swift */,
+				9F4F3EE1EDC7BDE7A4AF2678 /* MessageParser.swift */,
+				FBB9BA04D1B6D00E5F809AFC /* ServerManager.swift */,
+				16F3CDE15DB780B1E0ADB318 /* WebSocketConnectionHandler.swift */,
+			);
+			path = Server;
+			sourceTree = "<group>";
+		};
+		250ABA3C83A0DAAB93740F15 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				D286A05611843F24114D3527 /* ContentView.swift */,
+				5FB59FE6DC15457E10C88B18 /* MainWindowController.swift */,
+				D02B246C77C03222078988A1 /* PreferencesView.swift */,
+				16941E2E94DB4921175FE6EC /* PreferencesWindowController.swift */,
+				F26F5A480A2379EC38796E01 /* StatusViewController.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		28D7094E75167B0EEE5D07FC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				5E63C2B18A6DA1F305DEC2F4 /* ActivityEvent.swift */,
+				73A161488C8ECCE4F9F0A9D2 /* Message.swift */,
+				8666638AFF03E7F1F5A015D3 /* ServerConfig.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3C2DB77A5982C32707370677 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B26C53EAA3C7A04F2F3465A5 /* AVFoundation.framework */,
+				DC10E41E67FEE6D657EDF805 /* CoreGraphics.framework */,
+				26A158E04DC90CB1F02552F6 /* IOKit.framework */,
+				E6D6D6609E6109D5A0159E28 /* Network.framework */,
+				AB73B94AA56303B3FC377054 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		3C73A61E70D7188402B147ED /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0CDD6C5A5128A813D33626E1 /* ActivityMonitor.swift */,
+				7B1AF609B8AA221AD3D42E11 /* CameraService.swift */,
+				D2DA92FC11142B00F24916B4 /* LockService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		80092E41345352F3076307D0 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				9EBFF5B09B983FB0BCEF09DA /* Assets.xcassets */,
+				F31CF098BA36F401AF8D7D44 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		845F78642F4473F4003F74A7 /* Products */ = {
+			isa = PBXGroup;
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8FC89DEB66EF902956ECA1FC /* App */ = {
+			isa = PBXGroup;
+			children = (
+				CB5137741D24B4E9D92517E0 /* AppDelegate.swift */,
+				72B58A20829C93640E90A99E /* Mac_iPhoneLockServerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		950433DC5EAB58888B8F7223 = {
+			isa = PBXGroup;
+			children = (
+				8FC89DEB66EF902956ECA1FC /* App */,
+				B87101FB8F365765ADC1F31F /* Mac-iPhoneLockServer */,
+				28D7094E75167B0EEE5D07FC /* Models */,
+				80092E41345352F3076307D0 /* Resources */,
+				0377ED1224ECFF42DF717C15 /* Server */,
+				3C73A61E70D7188402B147ED /* Services */,
+				250ABA3C83A0DAAB93740F15 /* UI */,
+				C3D9397602406BACD2102E65 /* Utils */,
+				3C2DB77A5982C32707370677 /* Frameworks */,
+				E4AC8B05589D2668D61A564E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B87101FB8F365765ADC1F31F /* Mac-iPhoneLockServer */ = {
+			isa = PBXGroup;
+			children = (
+				16F628B998A8F4B329627B11 /* Mac-iPhoneLockServer.xcodeproj */,
+			);
+			name = "Mac-iPhoneLockServer";
+			path = .;
+			sourceTree = "<group>";
+		};
+		C3D9397602406BACD2102E65 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				711ED8A11B87F8734D8CA1FD /* Extensions.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		E4AC8B05589D2668D61A564E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4DFB1AAA1C1803E704AA4CA7 /* Mac-iPhoneLockServer.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B74A8581D91CF1F643C95F36 /* Mac-iPhoneLockServer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 86088825B85455CE83F3C81C /* Build configuration list for PBXNativeTarget "Mac-iPhoneLockServer" */;
+			buildPhases = (
+				6048D5AAE10A4A28EB42395D /* Sources */,
+				0F596A8960856908ECE7F31D /* Resources */,
+				047959DC405A763D6C524B79 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Mac-iPhoneLockServer";
+			packageProductDependencies = (
+			);
+			productName = "Mac-iPhoneLockServer";
+			productReference = 4DFB1AAA1C1803E704AA4CA7 /* Mac-iPhoneLockServer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6FE15B4969A083B3D53EAD4B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 1BD1AB87ACC67C68DFF1E89E /* Build configuration list for PBXProject "Mac-iPhoneLockServer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 950433DC5EAB58888B8F7223;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = 845F78642F4473F4003F74A7 /* Products */;
+					ProjectRef = 16F628B998A8F4B329627B11 /* Mac-iPhoneLockServer.xcodeproj */;
+				},
+			);
+			projectRoot = "";
+			targets = (
+				B74A8581D91CF1F643C95F36 /* Mac-iPhoneLockServer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0F596A8960856908ECE7F31D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2CEE24A92EB35E8F0D9CF03E /* Assets.xcassets in Resources */,
+				D22DDF270FE6F4C63DACDB7A /* Mac-iPhoneLockServer.xcodeproj in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6048D5AAE10A4A28EB42395D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				21D0D311C935461E6F3F035F /* ActivityEvent.swift in Sources */,
+				2C6F38AF15E8CBBAFCEF2A1F /* ActivityMonitor.swift in Sources */,
+				A5CF93AD2D096A670F996272 /* AppDelegate.swift in Sources */,
+				2751D3962B25A95CB4F2F662 /* CameraService.swift in Sources */,
+				116F67CE70AF18B658E9C093 /* ConnectionHandler.swift in Sources */,
+				CEB5AD489168E1F6C7971C9F /* ContentView.swift in Sources */,
+				A77E6D03F5E5873A4A3EC327 /* Extensions.swift in Sources */,
+				8EAE866FD939F0E9C6BFF68C /* LockService.swift in Sources */,
+				9B4A455C76E08BBFFFB60BBE /* Mac_iPhoneLockServerApp.swift in Sources */,
+				082DD269AF81F42763E24D32 /* MainWindowController.swift in Sources */,
+				6A5F36D3E73C1BCBBFEFBA73 /* Message.swift in Sources */,
+				D712DEFBFFD94E85E8AEED34 /* MessageParser.swift in Sources */,
+				F5017787B8D3AC11C905C798 /* PreferencesView.swift in Sources */,
+				CD0338744A474F8975B5CC04 /* PreferencesWindowController.swift in Sources */,
+				76504705BC9139BCBBF0B533 /* ServerConfig.swift in Sources */,
+				749D5296BB7C67F442C7CE48 /* ServerManager.swift in Sources */,
+				DF88465937698F73BE907BA1 /* StatusViewController.swift in Sources */,
+				13372F9C0FDCEF4881877C7E /* WebSocketConnectionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		27C0CB01AFE2692D623B6B23 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Mac-iPhoneLockServer.entitlements";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.app.Mac-iPhoneLockServer";
+				PRODUCT_NAME = "Mac-iPhoneLockServer";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		2CA6A0407DB8F2A73DE93009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Mac-iPhoneLockServer.entitlements";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.app.Mac-iPhoneLockServer";
+				PRODUCT_NAME = "Mac-iPhoneLockServer";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		DDDB4202FFDA9A69E28C8FC3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		EFE26445DC044BE256CF17C1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1BD1AB87ACC67C68DFF1E89E /* Build configuration list for PBXProject "Mac-iPhoneLockServer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDDB4202FFDA9A69E28C8FC3 /* Debug */,
+				EFE26445DC044BE256CF17C1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		86088825B85455CE83F3C81C /* Build configuration list for PBXNativeTarget "Mac-iPhoneLockServer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				27C0CB01AFE2692D623B6B23 /* Debug */,
+				2CA6A0407DB8F2A73DE93009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6FE15B4969A083B3D53EAD4B /* Project object */;
+}

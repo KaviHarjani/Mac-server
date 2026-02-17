@@ -1,0 +1,54 @@
+name: Mac-iPhoneLockServer
+options:
+  bundleIdPrefix: com.app
+  deploymentTarget:
+    macOS: "13.0"
+  xcodeVersion: "15.0"
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+
+targets:
+  Mac-iPhoneLockServer:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: .
+        excludes:
+          - "*.entitlements"
+          - "project.yml"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.app.Mac-iPhoneLockServer
+        INFOPLIST_FILE: Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Mac-iPhoneLockServer.entitlements
+        SWIFT_VERSION: "5.9"
+        MACOSX_DEPLOYMENT_TARGET: "13.0"
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_IDENTITY: "-"
+        PRODUCT_NAME: Mac-iPhoneLockServer
+        COMBINE_HIDPI_IMAGES: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ENABLE_APP_SANDBOX: NO
+    entitlements:
+      path: Mac-iPhoneLockServer.entitlements
+      properties:
+        com.apple.security.app-sandbox: false
+    info:
+      path: Resources/Info.plist
+    dependencies:
+      - framework: Network.framework
+        embed: false
+      - framework: AVFoundation.framework
+        embed: false
+      - framework: CoreGraphics.framework
+        embed: false
+      - framework: IOKit.framework
+        embed: false
+      - framework: SwiftUI.framework
+        embed: false
