@@ -16,25 +16,82 @@ final class LockService {
     // MARK: - Public Methods
 
     func lock() {
-        // Method 1: Use loginwindow to lock
+        // Try multiple methods to lock the screen
+        
+        // Method 1: Use AppleScript to trigger Control+Command+Q (requires Accessibility permission)
+        if lockViaAppleScript() {
+            isLocked = true
+            return
+        }
+        
+        // Method 2: Use ScreenSaverEngine
+        if launchScreenSaver() {
+            isLocked = true
+            return
+        }
+        
+        // Method 3: Sleep display as last resort
+        sleepDisplay()
+    }
+    
+    private func lockViaAppleScript() -> Bool {
+        // Use AppleScript to trigger the lock screen keyboard shortcut (Control+Command+Q)
+        // Note: This requires Accessibility permissions
         let task = Process()
-        task.launchPath = "/usr/bin/pmset"
-        task.arguments = ["displaysleepnow"]
-
+        task.launchPath = "/usr/bin/osascript"
+        task.arguments = ["-e", """
+            tell application "System Events"
+                keystroke "q" using {control down, command down}
+            end tell
+            """]
+        
         do {
             try task.run()
             task.waitUntilExit()
-
+            
             if task.terminationStatus == 0 {
-                isLocked = true
-                print("Mac locked successfully")
-            } else {
-                // Fallback: Use CGSession
-                lockViaCGSession()
+                print("Lock screen triggered via AppleScript")
+                return true
             }
         } catch {
-            print("Failed to lock: \(error)")
-            lockViaCGSession()
+            print("AppleScript lock failed: \(error)")
+        }
+        return false
+    }
+    
+    private func launchScreenSaver() -> Bool {
+        // This starts the screensaver which will require password if configured
+        let task = Process()
+        task.launchPath = "/usr/bin/open"
+        task.arguments = ["-a", "ScreenSaverEngine"]
+        
+        do {
+            try task.run()
+            task.waitUntilExit()
+            
+            if task.terminationStatus == 0 {
+                print("Screen saver started successfully")
+                return true
+            }
+        } catch {
+            print("ScreenSaverEngine failed: \(error)")
+        }
+        return false
+    }
+    
+    private func sleepDisplay() {
+        // This only sleeps the display - least secure option
+        let task = Process()
+        task.launchPath = "/usr/bin/pmset"
+        task.arguments = ["displaysleepnow"]
+        
+        do {
+            try task.run()
+            task.waitUntilExit()
+            isLocked = task.terminationStatus == 0
+            print("Display slept (not a true lock)")
+        } catch {
+            print("pmset failed: \(error)")
         }
     }
 
@@ -65,22 +122,5 @@ final class LockService {
         }
 
         return nil
-    }
-
-    // MARK: - Private Methods
-
-    private func lockViaCGSession() {
-        // Alternative method using CGSession
-        let task = Process()
-        task.launchPath = "/System/Library/CoreServices/Menu Extras/User.menu/Contents/Resources/CGSession"
-        task.arguments = ["-suspend"]
-
-        do {
-            try task.run()
-            task.waitUntilExit()
-            isLocked = task.terminationStatus == 0
-        } catch {
-            print("CGSession lock failed: \(error)")
-        }
     }
 }
